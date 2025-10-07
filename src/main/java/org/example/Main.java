@@ -190,14 +190,14 @@ public class Main {
 
         while (running) {
             System.out.println("""
-                                1 - Check connection to database
-                                2 - Print whole table "Users"
-                                3 - Print field by id
-                                4 - Add new user
-                                5 - Update user by id
-                                6 - Delete user by id
-                                0 - Exit from application  
-                                """);
+                    1 - Check connection to database
+                    2 - Print whole table "Users"
+                    3 - Print field by id
+                    4 - Add new user
+                    5 - Update user by id
+                    6 - Delete user by id
+                    0 - Exit from application  
+                    """);
             int userChose;
             try {
                 userChose = inInt();
@@ -256,32 +256,5 @@ public class Main {
                 System.out.println("Error: " + e.getMessage());
             }
         }
-
-        // если юзер не найден в третьем и еще где то, то делать брейк... при вводе полей имя фамилия подписать перед вводом что мы вводим
-
-
-
-//
-//        checkConnection();
-//        returnAllTable();
-////                    preparedStatement.setInt(1, 1);
-//        String name = "Ghenadii";
-//        String surname = "Bukin";
-//        int salary = 100;
-//
-//        insertUser(name, surname, salary);
-//
-//        returnAllTable();
-//
-//        deleteUser(3);
-//        deleteUser(4);
-//
-//        returnAllTable();
-//
-//        returnUser(4);
-//
-//        updateUser(10, "sdds", "sdds", 12);
-//        returnUser(10);
-
     }
 }
